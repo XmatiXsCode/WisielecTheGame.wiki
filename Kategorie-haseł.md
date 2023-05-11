@@ -1,0 +1,1 @@
+Tu znajdziesz wszystkie hasła!
