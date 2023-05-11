@@ -1,1 +1,1 @@
-Jeśli chcesz poznać wszystko na temat trybu jednoosobowego, czytaj dalej!
+Jeśli chcesz poznać wszystkie informacje na ten temat, czytaj dalej!
